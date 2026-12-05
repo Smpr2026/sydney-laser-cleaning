@@ -1,0 +1,1 @@
+window.SLC_BOOKED=[];
